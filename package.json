@@ -12,10 +12,10 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "5.3.0",
-    "astro": "7.4.13"
+    "@fontsource-variable/archivo": "5.3.1",
+    "astro": "7.4.14"
   },
   "devDependencies": {
-    "playwright": "1.65.1"
+    "playwright": "1.65.2"
   }
 }
